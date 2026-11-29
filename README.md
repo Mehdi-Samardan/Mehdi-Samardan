@@ -1,26 +1,26 @@
 ```
  [1] 2  3  4  5                ℙ = { 2, 3, 5, 7, 11, 13, … }                 dino-black  ·  sun 29 nov  22:14
 
- ╭─ ulam spiral · primes ────────────────────────╮   ╭─ fastfetch ────────────────────────────────────────────╮
- │                                               │   │                                                        │
- │   ·           ·                   ·   ●   ·   │   │             __     mehdi@dino-black                    │
- │     ·           ·       ·   ·       ●       · │   │            / _)    os     arch ∘ hyprland              │
- │                   ·   ·           ●           │   │     .-^^^-/ /      theme  #000000 → #ffffff            │
- │         ·       ·   ·           ●             │   │  __/       /       focus  problem solving              │
- │                   ·   ·       ●       ·       │   │ <__.|_|-|_|        motto  ∀ problem ∃ algorithm        │
- │         ·               ·   ●                 │   │                                                        │
- │   ·           ·           ●                   │   ╰────────────────────────────────────────────────────────╯
- │     ·           ·       ●       ·             │   ╭─ languages · ∝ repos ──────────────────────────────────╮
- │           ·   ·   ·   ◆           ·           │   │ python       ████████████████████████  6/6             │
- │                     ●       ·           ·   · │   │ shell        ████████████████████░░░░  5/6             │
- │       ·   ·       ●                   ·   ·   │   │ javascript   ████████████████░░░░░░░░  4/6             │
- │             ·   ●           ·                 │   │ qml · lua    ████████████████░░░░░░░░  4/6             │
- │               ●                   ·   ·       │   │ html · css   ████████████░░░░░░░░░░░░  3/6             │
- │ ·   ·       ●           ·           ·       · │   │ typescript   ████████░░░░░░░░░░░░░░░░  2/6             │
- │   ·   ·   ●   ·                               │   │ c# · php     ████████░░░░░░░░░░░░░░░░  2/6             │
- │         ●           ·           ·       ·     │   │ sql · liquid ████████░░░░░░░░░░░░░░░░  2/6             │
- │       ●       ·                               │   │ L = { python, shell, js, ts, qml, lua, c#, … }         │
- │ ● n²+n+41   · other primes   ◆ start = 41     │   │                                                        │
+ ╭─ lazygit · open source ───────────────────────╮   ╭─ fastfetch ────────────────────────────────────────────╮
+ │ ❯ git log --graph --oneline                   │   │                                                        │
+ │                                               │   │             __     mehdi@dino-black                    │
+ │ *   a1f3c9e  merge: community fix             │   │            / _)    os     arch ∘ hyprland              │
+ │ |\                                            │   │     .-^^^-/ /      theme  #000000 → #ffffff            │
+ │ | * 9e8d7c1  fix: edge case       (you)       │   │  __/       /       focus  problem solving              │
+ │ | * 4b2a6f0  feat: new idea       (stranger)  │   │ <__.|_|-|_|        motto  ∀ problem ∃ algorithm        │
+ │ * | 7c5e3d2  docs: share what you learn       │   │                                                        │
+ │ |/                                            │   ╰────────────────────────────────────────────────────────╯
+ │ *   1d0b8a4  init: open source                │   ╭─ languages ────────────────────────────────────────────╮
+ │                                               │   │ python       ████████████████████████                  │
+ │ fork → branch → commit → PR → merge           │   │ rust         ██████████████████████░░                  │
+ │                                               │   │ shell        ████████████████████░░░░                  │
+ │ value(oss) = Σᵢ contributorᵢ  ≫  one dev      │   │ javascript   ████████████████░░░░░░░░                  │
+ │ open(code) ⇒ ∀ dev : learn(dev)               │   │ qml · lua    ████████████████░░░░░░░░                  │
+ │ bugs → 0   as   eyeballs → ∞                  │   │ html · css   ████████████░░░░░░░░░░░░                  │
+ │ license  MIT  ·  freedoms = { 0, 1, 2, 3 }    │   │ typescript   ████████░░░░░░░░░░░░░░░░                  │
+ │                                               │   │ c# · php     ████████░░░░░░░░░░░░░░░░                  │
+ │ star → fork → contribute → repeat ↺           │   │ sql · liquid ████████░░░░░░░░░░░░░░░░                  │
+ │                                               │   │ L = { python, rust, shell, js, ts, qml, lua, … }       │
  ╰───────────────────────────────────────────────╯   ╰────────────────────────────────────────────────────────╯
 
  ╭─ nvim · solve.py ───────────────────────────────────────────╮   ╭─ btop · prime counting ──────────────────╮
