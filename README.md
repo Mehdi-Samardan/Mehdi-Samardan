@@ -1,3 +1,9 @@
 # Mehdi Samardan
 
-Developing, committing, and pushing.
+A little about what I do:
+
+- Developing
+- Building projects
+- Learning new things
+- Committing
+- Pushing
